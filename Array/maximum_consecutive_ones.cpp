@@ -5,7 +5,7 @@ int main(){
   cout<<"enter the size of array : ";
   cin>>n;
   int arr[n];
-  cout<<"enter teh element in array : ";
+  cout<<"enter the element in array : ";
   for(int i=0;i<n;i++){
     cin>>arr[i];
   }

@@ -29,9 +29,10 @@
 //     return 0;
 // }
 
-// ------------------------------ANOTHER  METHOD------------------------------>
+// ------------------------------ANOTHER METHOD------------------------------>
 #include<bits/stdc++.h>
 using namespace std;
+  
 int main(){
   int size;
   cout<<"enter size :";

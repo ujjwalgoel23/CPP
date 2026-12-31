@@ -1,5 +1,6 @@
 #include<bits/stdc++.h>
 using namespace std;
+
 int main(){
    vector<int>a;
    int n;
@@ -11,16 +12,20 @@ int main(){
     cin>>k;
     a.push_back(k);
    }
+
    vector<int>ans;
    int maxi=INT_MIN;
    for(int i=(n-1);i>=0;i--){
     if(a[i]>maxi) ans.push_back(a[i]);
     maxi=max(maxi,a[i]);
    }
+
  sort(ans.begin(),ans.end());
  cout<<"resultant matrix is : ";
+
  for(int i=0;i<ans.size();i++){
     cout<<ans[i]<<"  ";
      }
+
     return 0;
 }
