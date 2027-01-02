@@ -30,7 +30,6 @@ int main(){
             }
             i++;
         }
-
         else{
             if(unionArr.size() ==0 || unionArr.back()!=arr2[j]){
                  unionArr.push_back(arr2[j]);
