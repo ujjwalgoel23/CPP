@@ -1,8 +1,10 @@
 // THIS CODE IS ALSO A OPTIMAL CODE       [ optimal approach]
 #include<bits/stdc++.h>
 using namespace std;
+
 int main(){
-  // input a rray
+
+  // input array
   int size;
   cout<<"enter size: ";
   cin>>size;
